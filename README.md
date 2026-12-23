@@ -720,6 +720,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [rthb](https://github.com/hatoo/rthb) - HTTP server benchmark.
 - [rattle-hpl-osu](https://github.com/dingp/rattle-hpl-osu) - Distributed HPL and OSU MPI benchmarks on Slurm.
 - [rattlebench](https://github.com/rattle-stack/rattlebench) - Offline benchmark of coding agents on contract implementation, review and proof repair.
+- [rattle-llm-eval](https://github.com/EricFinland/rattle-llm-eval) - Twenty tasks that measure how often LLM answers pass every test but are not proved.
 
 ## Community
 
