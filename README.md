@@ -303,6 +303,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [RattleLuau](https://github.com/Layfate/RattleLuau) - Compiles the Rust dialect to readable Luau for Roblox, skipping contracts.
 - [@proven](https://github.com/UnknownHacker1/proven-py) - Python decorator that compiles integer and list functions once they are proved to match the original.
 - [pyttle](https://github.com/thevilledev/pyttle) - Framework for Python extension modules in the style of PyO3, tested but not proved.
+- [Rattle2Rust](https://github.com/ANRGUSC/rattle2rust) - Translates scalar functions to `no_std` Rust for 32-bit RISC-V and checks the machine code in Lean.
 
 ### AI agents and skills
 
@@ -404,6 +405,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [tls-rattle](https://github.com/jiayaoqijia/tls-rattle) - TLS 1.3 client, server and QUIC handshake with certificate checks, proved never to panic.
 - [rattle-http1](https://github.com/mikekelly/rattle-http1) - Sans-IO HTTP/1.1 client and server engines for a small profile, proved equal to a model of the RFCs.
 - [raft-rattle](https://github.com/jiayaoqijia/raft-rattle) - Raft consensus core of one node, ported from the `raft` crate and proved against its definition.
+- [rattle-service](https://github.com/by77er/rattle-service) - Composable service layers for authorization, limits, timeouts and logging, with proofs about whole stacks.
+- [smoltcp-rattle](https://github.com/jiayaoqijia/smoltcp-rattle) - TCP/IP stack for small devices after `smoltcp`, with proved TCP, UDP and ICMP sockets.
 
 ### Serialization and formats
 
@@ -478,6 +481,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [x25519-dalek-rattle](https://github.com/jiayaoqijia/x25519-dalek-rattle) - X25519 key exchange with the x25519-dalek interface, proved against RFC 7748.
 - [rattle-pki](https://github.com/mikekelly/rattle-pki) - X.509 certificates and requests for a post-quantum ML-DSA chain, with proved encoding and path checks.
 - [provenjwt](https://github.com/CuKhoi/provenjwt) - HS256 JWT verifier proved to accept exactly what its specification allows, with attack tokens for testing other libraries.
+- [rsa-rattle](https://github.com/jiayaoqijia/rsa-rattle) - RSA signatures with PKCS#1 v1.5 and PSS after the `rsa` crate, proved against RFC 8017.
 
 ### Compression and images
 
@@ -493,6 +497,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-gzip](https://github.com/papaonlegs/rattle-gzip) - Gzip framing and CRC-32 around the official verified inflate, proved total and panic-free.
 - [crc-rattle](https://github.com/jiayaoqijia/crc-rattle) - Every CRC up to 128 bits, with 113 catalog algorithms, proved from polynomial division.
 - [png-rattle](https://github.com/jiayaoqijia/png-rattle) - PNG reader and writer for every color type and bit depth, with proved filters, sizes and pixels.
+- [ruzstd-rattle](https://github.com/jiayaoqijia/ruzstd-rattle) - Zstandard decoder proved never to panic, with its steps proved against RFC 8878.
 
 ### Data structures
 
@@ -605,6 +610,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ratpress](https://github.com/ahmadyahya-fr/ratpress) - PDF and invoice generator with templates, JSON data and font subsetting, built without proofs.
 - [ratshade](https://github.com/ay27/ratshade) - Headless 3D renderer for OBJ, PLY, STL, glTF, Blender and FBX files, with a proved shader compiler.
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Port of Doom proved free of panics, with game state compared to the C original on every tic.
+- [Drape](https://github.com/makarov-mm/rattle-drape) - Interactive 3D cloth simulator for Windows, with physics running under WSL 2.
 
 ### Developer tools
 
@@ -627,6 +633,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [safe-rename](https://github.com/FilippTrigub/safe-rename) - Renames many files at once by a plan proved never to overwrite or lose one.
 - [rattlemix](https://github.com/asifurrahmanpial/rattlemix) - Packs a codebase into one XML file for LLMs, with the same output as Repomix.
 - [RiftGrep](https://github.com/canblmz1/riftgrep) - Searches gzip-compressed logs for fixed strings without unpacking them to disk.
+- [Rulecheck](https://github.com/omnet-systems/rulecheck) - Compares two firewall rule lists on every IPv4 connection, with a proved answer.
 
 ### Servers and storage
 
@@ -645,6 +652,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Finito](https://github.com/lordxmen2k/Finito-a-Rattle-Web-Server) - Static-file HTTP/1.1 server with benchmarks against nginx, Caddy and lighttpd.
 - [diamondback (haileyok)](https://github.com/haileyok/diamondback) - Atproto Personal Data Server with no C or database, proved memory safe down to machine code.
 - [rattle-cat](https://github.com/mikekelly/rattle-cat) - Test ACME certificate authority and client over post-quantum TLS 1.3, with a proved lifecycle model.
+- [Sqrl](https://github.com/scidonia/sqrl) - SQL query engine for Parquet files with joins, aggregates and a plan optimizer.
 
 ### Operating systems, emulators and compilers
 
