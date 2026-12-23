@@ -591,6 +591,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [unbeatable](https://github.com/UnknownHacker1/unbeatable) - Four-in-a-row player proved at the x86 level to win every game ([play online](https://unknownhacker1.github.io/unbeatable/)).
 - [plotlet](https://github.com/smol-hu/plotlet) - Command-line tool that turns CSV tables into PNG and SVG charts, with a proved-total core.
 - [ratpress](https://github.com/ahmadyahya-fr/ratpress) - PDF and invoice generator with templates, JSON data and font subsetting, built without proofs.
+- [ratshade](https://github.com/ay27/ratshade) - Headless 3D renderer for OBJ, PLY, STL, glTF, Blender and FBX files, with a proved shader compiler.
 
 ### Developer tools
 
