@@ -283,6 +283,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattlec (ANRGUSC)](https://github.com/ANRGUSC/rattlec) - Preview compiler for a language subset with runtime contract guards and parallel official proof builds.
 - [rattle-guard](https://github.com/Krshs90/rattle-guard) - Static auditor for vacuous contracts, axioms and unproved targets, with SARIF output and a GitHub Action.
 - [Provably](https://github.com/hikionori/provably) - Cargo command that checks contracts on existing Rust functions, with AnTT rechecking the proofs.
+- [rattle-doc](https://github.com/by77er/rattle-doc) - Documentation generator like rustdoc that labels what is proved of each function and what the proofs assume.
 
 ### Migration and interop
 
@@ -299,6 +300,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-migrate](https://github.com/omnet-systems/rattle-migrate) - Translates C functions or projects into the Rust dialect, with a review report and an agent skill.
 - [RattleLuau](https://github.com/Layfate/RattleLuau) - Compiles the Rust dialect to readable Luau for Roblox, skipping contracts.
 - [@proven](https://github.com/UnknownHacker1/proven-py) - Python decorator that compiles integer and list functions once they are proved to match the original.
+- [pyttle](https://github.com/thevilledev/pyttle) - Framework for Python extension modules in the style of PyO3, tested but not proved.
 
 ### AI agents and skills
 
@@ -343,6 +345,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-wasm (justbecauselabs)](https://github.com/justbecauselabs/rattle-wasm) - Rattle's path tracer running in the browser.
 - [rattle-wasm (RattleNative)](https://github.com/RattleNative/rattle-wasm) - WebAssembly backend and SDK built from MIR, with Cloudflare Workers examples.
 - [rattle-wasm (by77er)](https://github.com/by77er/rattle-wasm) - WebAssembly backend for whole programs, with an AnTT proof that the module keeps the verified claim.
+- [rattle-wasm-llvm](https://github.com/midagedev/rattle-wasm-llvm) - Compiles libraries to WebAssembly through LLVM for JavaScript to call, tested but not proved.
 
 ### Community forks
 
@@ -397,6 +400,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [quic-rattle](https://github.com/jiayaoqijia/quic-rattle) - Sans-IO QUIC version 1 and libp2p over it, proved never to panic.
 - [Fang (hvckfy)](https://github.com/hvckfy/Rattle-Fang) - Gin-inspired HTTP/1.1 framework with routing, middleware, a worker pool and WebSockets.
 - [tls-rattle](https://github.com/jiayaoqijia/tls-rattle) - TLS 1.3 client, server and QUIC handshake with certificate checks, proved never to panic.
+- [rattle-http1](https://github.com/mikekelly/rattle-http1) - Sans-IO HTTP/1.1 client and server engines for a small profile, proved equal to a model of the RFCs.
+- [raft-rattle](https://github.com/jiayaoqijia/raft-rattle) - Raft consensus core of one node, ported from the `raft` crate and proved against its definition.
 
 ### Serialization and formats
 
@@ -506,6 +511,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-ds](https://github.com/omnet-systems/rattle-ds) - Data structures and algorithms for graphs, text and ranges, proved correct and total without preconditions.
 - [hdrhistogram-rattle](https://github.com/jiayaoqijia/hdrhistogram-rattle) - High dynamic range histograms for latency percentiles, with proved buckets and quantiles.
 - [hashbrown-rattle](https://github.com/jiayaoqijia/hashbrown-rattle) - Hash map and set with the hashbrown interface, proved to behave as a mathematical map.
+- [petgraph-rattle](https://github.com/jiayaoqijia/petgraph-rattle) - Directed graphs with the petgraph interface and proved reachability, topological order and shortest paths.
 
 ### Math and machine learning
 
@@ -592,6 +598,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [plotlet](https://github.com/smol-hu/plotlet) - Command-line tool that turns CSV tables into PNG and SVG charts, with a proved-total core.
 - [ratpress](https://github.com/ahmadyahya-fr/ratpress) - PDF and invoice generator with templates, JSON data and font subsetting, built without proofs.
 - [ratshade](https://github.com/ay27/ratshade) - Headless 3D renderer for OBJ, PLY, STL, glTF, Blender and FBX files, with a proved shader compiler.
+- [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Port of Doom proved free of panics, with game state compared to the C original on every tic.
 
 ### Developer tools
 
