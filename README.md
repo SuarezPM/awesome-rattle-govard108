@@ -640,6 +640,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rulecheck](https://github.com/omnet-systems/rulecheck) - Compares two firewall rule lists on every IPv4 connection, with a proved answer.
 - [vhs-rattle](https://github.com/apenugon/vhs-rattle) - Renders terminal demos from `.tape` scripts to GIF, PNG and SVG without a browser or FFmpeg.
 - [rattlesnap](https://github.com/FiExplorer11020/rattlesnap) - Turns source code into PNG images without a browser, built without proofs.
+- [pbr-rattle](https://github.com/apenugon/pbr-rattle) - Generates seamless PBR texture sets (albedo, normal, roughness, height, AO) as PNG without a GPU.
+- [merm](https://github.com/apenugon/merm) - Renders flowchart, sequence, state, ER and class Mermaid diagrams to SVG without Node.js or Chromium.
 
 ### Servers and storage
 
