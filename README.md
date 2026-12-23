@@ -159,6 +159,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle In-Depth](https://github.com/krpraveen0/rattle-in-depth-course) - Course on the compiler, AnTT proofs and x86 refinement.
 - [Learning Rust and Rattle](https://github.com/kmmuntasir/learning-rust-and-rattle) - Phone-friendly course that teaches both languages side by side.
 - [Rattlify](https://github.com/HiradEmami/rattlify) - Browser course with 65 lessons, puzzles, a game and cheat sheets in 11 languages. ([Site](https://hirademami.github.io/rattlify/))
+- [A Tour of Rattle](https://github.com/garyriver/tour-of-rattle) - Twenty interactive lessons that compile in the browser and show proof goals and assembly. ([Site](https://garyriver.github.io/tour-of-rattle/))
 
 ### Tutorials and examples
 
@@ -284,6 +285,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-guard](https://github.com/Krshs90/rattle-guard) - Static auditor for vacuous contracts, axioms and unproved targets, with SARIF output and a GitHub Action.
 - [Provably](https://github.com/hikionori/provably) - Cargo command that checks contracts on existing Rust functions, with AnTT rechecking the proofs.
 - [rattle-doc](https://github.com/by77er/rattle-doc) - Documentation generator like rustdoc that labels what is proved of each function and what the proofs assume.
+- [rattle-warden](https://github.com/davesanvil/rattle-warden) - Finds lines in a change that weaken contracts, tests or CI checks, with a GitHub Action.
 
 ### Migration and interop
 
@@ -448,6 +450,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-utf8](https://github.com/maxjski/rattle-utf8) - AVX2 UTF-8 validator with AnTT proofs for the function and its assembly.
 - [html5-parser](https://github.com/olivetty/html5-parser) - HTML5 tokenizer and tree builder, proved never to abort and always to end.
 - [encoding_rs-rattle](https://github.com/jiayaoqijia/encoding_rs-rattle) - All 40 web text encodings with the encoding_rs interface, proved against the WHATWG Encoding Standard.
+- [regex-automata-rattle](https://github.com/jiayaoqijia/regex-automata-rattle) - Regular expressions with the syntax of the `regex` crate and a proved PikeVM matcher.
 
 ### Cryptography
 
@@ -526,6 +529,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-geo](https://github.com/mraad/rattle-geo) - OGC spatial predicates and geometry repair, proved panic-free and compared with GEOS.
 - [biginteger-rattle](https://github.com/mmurshed/biginteger-rattle) - Port of the BigMath big-integer library with proved limb, multiplication and division routines.
 - [RattleCV](https://github.com/Sakiel2025/RattleCV) - Object detection post-processing with proved ranking and non-maximum suppression, plus Python bindings.
+- [rattle-tensor](https://github.com/alexvresearch/rattle-tensor) - N-dimensional arrays with broadcasting, matrix products, gradients and AnTT contracts.
+- [rattle-verified-llama-cpu-kernels](https://github.com/airjan-airlines/rattle-verified-llama-cpu-kernels) - Scalar llama.cpp kernels rewritten with proved floating-point error bounds.
 
 ### Databases
 
@@ -538,6 +543,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-sqlite](https://github.com/papaonlegs/rattle-sqlite) - Read-only SQLite 3 file reader without SQL, proved total and panic-free on damaged files.
 - [Stele](https://github.com/larsgart/stele) - Embedded transactional key-value store with a proved B+ tree and crash-safe commit protocol.
 - [LemmaDB](https://github.com/reachjalil/lemmadb) - Small PostgreSQL-compatible database with AnTT proofs of its design; the code is tested, not proved.
+- [redb-rattle](https://github.com/jiayaoqijia/redb-rattle) - Embedded key-value store after `redb`, with a proof that a crash keeps the old or new state.
 
 ### Graphics, UI and physics
 
@@ -619,6 +625,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [stateright-rattle](https://github.com/electronjoe/stateright-rattle) - Model checker for distributed systems, ported from Stateright, with a proved kernel that rechecks verdicts.
 - [lastcopy](https://github.com/moelsaka01/lastcopy) - Moves duplicate files to quarantine by a plan proved to keep one copy of each.
 - [safe-rename](https://github.com/FilippTrigub/safe-rename) - Renames many files at once by a plan proved never to overwrite or lose one.
+- [rattlemix](https://github.com/asifurrahmanpial/rattlemix) - Packs a codebase into one XML file for LLMs, with the same output as Repomix.
+- [RiftGrep](https://github.com/canblmz1/riftgrep) - Searches gzip-compressed logs for fixed strings without unpacking them to disk.
 
 ### Servers and storage
 
