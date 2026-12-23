@@ -160,6 +160,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Learning Rust and Rattle](https://github.com/kmmuntasir/learning-rust-and-rattle) - Phone-friendly course that teaches both languages side by side.
 - [Rattlify](https://github.com/HiradEmami/rattlify) - Browser course with 65 lessons, puzzles, a game and cheat sheets in 11 languages. ([Site](https://hirademami.github.io/rattlify/))
 - [A Tour of Rattle](https://github.com/garyriver/tour-of-rattle) - Twenty interactive lessons that compile in the browser and show proof goals and assembly. ([Site](https://garyriver.github.io/tour-of-rattle/))
+- [Learn Rattle](https://www.gcjana.in/courses/learn-rattle/) - Free course in 19 chapters with 59 proof exercises that AnTT checks in the browser.
 
 ### Tutorials and examples
 
@@ -286,6 +287,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Provably](https://github.com/hikionori/provably) - Cargo command that checks contracts on existing Rust functions, with AnTT rechecking the proofs.
 - [rattle-doc](https://github.com/by77er/rattle-doc) - Documentation generator like rustdoc that labels what is proved of each function and what the proofs assume.
 - [rattle-warden](https://github.com/davesanvil/rattle-warden) - Finds lines in a change that weaken contracts, tests or CI checks, with a GitHub Action.
+- [rattle-compiler-errors](https://github.com/martinshane/rattle-compiler-errors) - Explains 275 compiler refusals and shows a proved fix for nearly all of them.
 
 ### Migration and interop
 
@@ -407,6 +409,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [raft-rattle](https://github.com/jiayaoqijia/raft-rattle) - Raft consensus core of one node, ported from the `raft` crate and proved against its definition.
 - [rattle-service](https://github.com/by77er/rattle-service) - Composable service layers for authorization, limits, timeouts and logging, with proofs about whole stacks.
 - [smoltcp-rattle](https://github.com/jiayaoqijia/smoltcp-rattle) - TCP/IP stack for small devices after `smoltcp`, with proved TCP, UDP and ICMP sockets.
+- [etherparse-rattle](https://github.com/jiayaoqijia/etherparse-rattle) - Network packet parser after the `etherparse` crate, with every layer proved to lie inside its packet.
 
 ### Serialization and formats
 
@@ -434,6 +437,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-time](https://github.com/papaonlegs/rattle-time) - UTC dates, epoch conversion and strict RFC 3339 parsing, proved total and panic-free.
 - [fdt-rattle](https://github.com/jiayaoqijia/fdt-rattle) - Flattened device tree reader, proved to return exactly the nodes and properties in the specification.
 - [coilcsv](https://github.com/iluebbe/coilcsv) - CSV reader and writer, proved to accept exactly the grammar and read back what it wrote.
+- [chrono-rattle](https://github.com/jiayaoqijia/chrono-rattle) - Dates, times, offsets and RFC 3339 text after the `chrono` crate, with proved calendar rules.
 
 ### Text and Unicode
 
@@ -634,6 +638,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattlemix](https://github.com/asifurrahmanpial/rattlemix) - Packs a codebase into one XML file for LLMs, with the same output as Repomix.
 - [RiftGrep](https://github.com/canblmz1/riftgrep) - Searches gzip-compressed logs for fixed strings without unpacking them to disk.
 - [Rulecheck](https://github.com/omnet-systems/rulecheck) - Compares two firewall rule lists on every IPv4 connection, with a proved answer.
+- [vhs-rattle](https://github.com/apenugon/vhs-rattle) - Renders terminal demos from `.tape` scripts to GIF, PNG and SVG without a browser or FFmpeg.
+- [rattlesnap](https://github.com/FiExplorer11020/rattlesnap) - Turns source code into PNG images without a browser, built without proofs.
 
 ### Servers and storage
 
@@ -671,6 +677,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [lll](https://github.com/Robertorosmaninho/lean-like-language) - Independent Lean 4 proof-checking kernel, proved memory safe.
 - [zx-rattle](https://github.com/mark1010/zx-rattle) - 48K ZX Spectrum emulator with a browser screen, proved memory safe.
 - [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
+- [Glassbox](https://github.com/foggysteam/glassbox) - RISC-V emulator proved against its rulebook that runs Linux and Doom and can rewind to any moment.
 
 ### AI and agents
 
@@ -710,6 +717,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - 8-bit ALU compiled to Verilog with Google XLS.
 - [aero-verified](https://github.com/alex-janjic/aero-verified) - FAA pilot currency, flight, duty and rest rules, proved to match their formal spec.
 - [ros2_rattle](https://github.com/melnykai/ros2_rattle) - ROS 2 topic, service and action nodes that call the C client library through shims, unproved.
+- [zhl16c-rattle](https://github.com/hirokifukui/zhl16c-rattle) - No-decompression limit of the Bühlmann ZHL-16C diving model with proved error bounds, not for diving.
 
 ## AnTT and Formal Proofs
 
